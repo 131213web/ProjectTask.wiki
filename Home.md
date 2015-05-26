@@ -1,14 +1,4 @@
-Welcome to the ProjectTask wiki!
 
-团队成员（学号 姓名）：
-
-13121266 詹荣 （组长，后端）
-13121245 张嘉伟 （后端）
-13121247 曹红阳 （前端）
-13121256 廖京威  （前端）
-13121263 郭思 （前端）
-13121287 董丹 （前端）
-13121302 巩坚 （后端，创意提出者）
-13121311 杨璐琼 （后端）
-
-团队成员的Github账号均与学号相同
+# Web工程项目
+* [组员信息](https://github.com/131213web/ProjectTask/wiki/task1-组员信息)
+* [项目建议书](https://github.com/131213web/ProjectTask/wiki/task2-项目建议书)
