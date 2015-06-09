@@ -11,7 +11,7 @@
 + 动态  
 ![动态](qrc:/mdcharm.png "MdCharm")
 + 静态  
-![静态](qrc:/mdcharm.png "MdCharm")
+![静态](https://github.com/131213web/ProjectTask/blob/master/tasks/task04/classDiagram.png "MdCharm")
 
 ##超文本建模
 + 动态  
