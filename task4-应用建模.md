@@ -8,25 +8,26 @@
 ![活动图](https://github.com/131213web/ProjectTask/blob/master/tasks/task04/activity_diagram3.png "活动图")
 
 ##内容建模
-+ 动态  
-![动态](qrc:/mdcharm.png "MdCharm")
 + 静态  
 ![静态](https://github.com/131213web/ProjectTask/blob/master/tasks/task04/classDiagram.png "MdCharm")
++ 动态  
+![动态](qrc:/mdcharm.png "MdCharm")
+
 
 ##超文本建模
-+ 动态  
-![动态](qrc:/mdcharm.png "MdCharm")
 + 静态  
 ![静态](qrc:/mdcharm.png "MdCharm")
++ 动态  
+![动态](qrc:/mdcharm.png "MdCharm")
 
 ##展示建模
-+ 动态  
-![动态](qrc:/mdcharm.png "MdCharm")
 + 静态  
 ![静态](qrc:/mdcharm.png "MdCharm")
++ 动态  
+![动态](qrc:/mdcharm.png "MdCharm")
 
 ##适应性建模
-+ 动态  
-![动态](qrc:/mdcharm.png "MdCharm")
 + 静态  
 ![静态](qrc:/mdcharm.png "MdCharm")
++ 动态  
+![动态](qrc:/mdcharm.png "MdCharm")
