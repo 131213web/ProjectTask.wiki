@@ -4,3 +4,4 @@
 * [项目建议书](https://github.com/131213web/ProjectTask/wiki/task2-项目建议书)
 * [需求规格说明书](https://github.com/131213web/ProjectTask/wiki/task3-需求规格说明书)
 * [应用建模](https://github.com/131213web/ProjectTask/wiki/task4-%E5%BA%94%E7%94%A8%E5%BB%BA%E6%A8%A1)
+* [应用架构](https://github.com/131213web/ProjectTask/wiki/task5-%E5%BA%94%E7%94%A8%E6%9E%B6%E6%9E%84)
