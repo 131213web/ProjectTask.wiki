@@ -11,6 +11,8 @@
   + 首页图片展示：点击首页上的音乐图片将直接跳转到该音乐版面，用户可以查看详细信息或者进一步操作。
 
   ![test](https://github.com/131213web/ProjectTask/blob/master/tasks/task06/display.PNG "sdf")
+  + 音乐推荐：可以按照语种、流派、年代、风格、地域等类别进行推荐。该模块会给出一些当前网站默认的一些推荐，如校园风格、小语种。
+  ![全局导航](https://github.com/131213web/ProjectTask/blob/master/tasks/task06/recommend.png "音乐推荐")
   + 音乐分类：点击代表音乐分类的图片进入相应的音乐分区，
 
   ![test](https://github.com/131213web/ProjectTask/blob/master/tasks/task06/category.PNG "sdf")
